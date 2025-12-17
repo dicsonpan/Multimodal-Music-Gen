@@ -1,0 +1,8 @@
+{
+  "name": "Synesthesia: Multimodal Music Gen",
+  "description": "Transform drawings, gestures, and environment into real-time generative music using Gemini 2.5 Multimodal capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
